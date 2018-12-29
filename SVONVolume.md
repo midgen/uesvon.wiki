@@ -37,7 +37,7 @@ This settings limits the distance at which the following debug visualizations wi
 
 Note that these debug settings are only rendered up generating the octree.
 
-*Suggested default : Depends on the size of your scene/volume)
+*Suggested default : Depends on the size of your scene/volume*
 
 ### Debug Voxels
 Renders wireframe boxes for the 'above leaf' level voxels.
