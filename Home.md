@@ -24,3 +24,5 @@ Some code needs cleaning up, and a profiling/optimization pass. While in alpha s
 [SVONVolume](https://github.com/midgen/uesvon/wiki/SVONVolume)
 
 [SVONNavigation Component](https://github.com/midgen/uesvon/wiki/SVONNavigation)
+
+[BTTask SVON Move To](https://github.com/midgen/uesvon/wiki/SVONMoveTo)
