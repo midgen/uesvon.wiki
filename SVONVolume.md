@@ -2,6 +2,8 @@ The SVONVolume is the navigable volume, your AI will only be able to navigate wi
 ### Layers
 The number of layers in the octree (well, the number is actually this + 1, but whatever). The higher this value, the higher the resolution of the octree voxels. 
 
+Increasing this value will drastically increase the time it takes to generate the nav data.
+
 *Suggested default : 5*
 
 ### Collision Channel
@@ -17,7 +19,9 @@ If your pawn collision is larger than a leaf voxel, and the clearance is 0, then
 *Suggested default : 0.f*
 
 ### Generation Strategy
-Either generate the octree on BeginPlay, or use the saved octree that you generated while in the editor. 
+Using 'Use Baked' will cause the nav data to be serialized and saved when you save the asset, then de-serialized and loaded when the asset loads. 
+
+Using 'OnBeginPlay' will trigger nav data generation when the volume's BeginPlay is called. You almost certainly do *not* want this, it's just left over from early development.
 
 *Suggested default : Use Baked*
 
