@@ -2,7 +2,7 @@ The SVONVolume is the navigable volume, your AI will only be able to navigate wi
 ### Layers
 The number of layers in the octree (well, the number is actually this + 1, but whatever). The higher this value, the higher the resolution of the octree voxels. 
 
-I suggest starting with a value of 4 or 5, and experimenting. You may want to work with lower values during development and debugging, and increase the value for production.
+*Suggested default : 5*
 
 ### Collision Channel
 The collision channel used for testing the blocking of each voxel. Note that the plugin currently just uses the built-in function OverlapBlockingTestByChannel. Setting this to 'Pawn' is probably a good starting point if you aren't sure.
