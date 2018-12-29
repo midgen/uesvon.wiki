@@ -1,4 +1,5 @@
-# Welcome to the uesvon wiki!
+# UESVON (UnrealEngine Sparse Voxel Octree Navigation)
+
 
 # Basic Setup
 
@@ -8,10 +9,8 @@
 4. Call the task AITask_SVONMoveTo, easiest by using the SVON Move To behaviour tree node
 
 # Detailed Configuration
-
 ## SVONVolume
 The SVONVolume is the navigable volume, your AI will only be able to navigate within it. It contains the octree data that is used for navigation, and is the main thing you'll need to tweak the settings of. Settings are contained in the 'SVO Navigation' section of the details panel.
-
 ### Layers
 The number of layers in the octree (well, the number is actually this + 1, but whatever). The higher this value, the higher the resolution of the octree voxels. 
 
