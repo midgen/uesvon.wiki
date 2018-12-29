@@ -1,4 +1,6 @@
 ### [Home](https://github.com/midgen/uesvon/wiki)
+[Status](https://github.com/midgen/uesvon/wiki#status)
+[Basic Setup](https://github.com/midgen/uesvon/wiki#basic-setup)
 ### Configuration
 * [SVONVolume](https://github.com/midgen/uesvon/wiki/SVONVolume)
 * [SVONNavigation Component](https://github.com/midgen/uesvon/wiki/SVONNavigation)
