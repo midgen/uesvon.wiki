@@ -1,5 +1,5 @@
 # UESVON (UnrealEngine Sparse Voxel Octree Navigation)
-This plugin provides 3D navmesh generation, and pathfinding capabilities in UnrealEngine.  Alternatively, you could use the octree data structure for other purposes such as sensory occlusion etc.
+This plugin provides 3D navmesh generation, and pathfinding capabilities in UnrealEngine. 
 
 The plugin is based on the article "3D Flight Navigation Using Sparse Voxel Octrees" by Daniel Brewer in Game AI Pro 3.
 
