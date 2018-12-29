@@ -1,4 +1,4 @@
-# # Welcome to the uesvon wiki!
+# Welcome to the uesvon wiki!
 
 # Basic Setup
 
