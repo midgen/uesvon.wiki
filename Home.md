@@ -1,5 +1,5 @@
 # UESVON (UnrealEngine Sparse Voxel Octree Navigation)
-This plugin provides full 3D navigation capabilities to your AI pawns in UnrealEngine. Alternatively, you could use the octree data structure for other purposes such as sensory occlusion etc. Contributors welcome.
+This plugin provides 3D navmesh generation, and pathfinding capabilities in UnrealEngine.  Alternatively, you could use the octree data structure for other purposes such as sensory occlusion etc.
 
 ### Status
 The plugin is in alpha state. It is working and you can use it now, but there may be some bugs. If you find any, please create an [Issue](https://github.com/midgen/uesvon/issues).
