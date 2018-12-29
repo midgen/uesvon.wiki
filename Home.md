@@ -22,4 +22,5 @@ Some code needs cleaning up, and a profiling/optimization pass. While in alpha s
 
 ### Detailed Configuration
 [SVONVolume](https://github.com/midgen/uesvon/wiki/SVONVolume)
+
 [SVONNavigation Component](https://github.com/midgen/uesvon/wiki/SVONNavigation)
