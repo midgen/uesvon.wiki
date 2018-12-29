@@ -2,3 +2,5 @@ Behaviour Tree node that attempts to navigate a pawn to the desired target, usin
 
 ### Use Async Pathfinding
 When checked, the MoveTo task will use an async SVONFindPathTask to pathfind.
+
+*Suggested default : On*
