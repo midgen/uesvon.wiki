@@ -5,17 +5,21 @@ The number of layers in the octree (well, the number is actually this + 1, but w
 *Suggested default : 5*
 
 ### Collision Channel
-The collision channel used for testing the blocking of each voxel. Note that the plugin currently just uses the built-in function OverlapBlockingTestByChannel. Setting this to 'Pawn' is probably a good starting point if you aren't sure.
+The collision channel used for testing the blocking of each voxel. Note that the plugin currently just uses the built-in function OverlapBlockingTestByChannel. 
+
+*Suggested default : Pawn*
 
 ### Clearance
 The amount of clearance (in extents) required around a leaf voxel.
 
 If your pawn collision is larger than a leaf voxel, and the clearance is 0, then the pathfinder will find paths that the pawn is physically unable to fit through. If your pawn is getting 'stuck' while navigating, try increasing this.
 
+*Suggested default : 0.f*
+
 ### Generation Strategy
 Either generate the octree on BeginPlay, or use the saved octree that you generated while in the editor. 
 
-This should always be 'Use Baked', unless you really, really want to have your game freeze during loading.
+*Suggested default : Use Baked*
 
 ### Num Layers  
 The number of layers in the current octree for this volume
@@ -32,6 +36,8 @@ Note that this is not currently a multi-threaded operation. The editor will free
 This settings limits the distance at which the following debug visualizations will be rendered. Trying to render the whole octree for a large scene will not be fun.
 
 Note that these debug settings are only rendered up generating the octree.
+
+*Suggested default : Depends on the size of your scene/volume)
 
 ### Debug Voxels
 Renders wireframe boxes for the 'above leaf' level voxels.
