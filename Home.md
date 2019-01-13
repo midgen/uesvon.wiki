@@ -13,10 +13,10 @@ Some code needs cleaning up, and a profiling/optimization pass. While in alpha s
 
 ### Basic Setup
 1. Install the plugin (either in your project or engine Plugins/ folder)
-2. Enable Gameplay Tasks in your Project Settings (this requirement will be removed in future)
+2. Enable Gameplay Tasks in your Project Settings
 3. Add an SVONVolume to your level (this is the navigable bounds)
-4. Add a SVONNavigationComponent to your AI Controller or Pawn
-5. Call the task AITask_SVONMoveTo, easiest by using the SVON Move To behaviour tree node
+4. Add a SVONNavigationComponent to your AI Controller
+5. Call the task _AI Task_ AITask_SVONMoveTo, or _Behavior Tree Task_ SVON Move To
 
 ### Detailed Configuration
 [SVONVolume](https://github.com/midgen/uesvon/wiki/SVONVolume)
